@@ -2,7 +2,8 @@ debug: true
 
 logging:
   level:
-    #    root: INFO
+    root: INFO
+    org.example: DEBUG
     org.springframework.web: DEBUG
     org.springframework.ai: DEBUG
     #    org.springframework.ai.chat.client: DEBUG
@@ -16,6 +17,9 @@ spring:
       chat:
         options:
           model: ${CHAT_MODEL}
+      embedding:
+        options:
+          model: ${EMBEDDING_MODEL}
     #    alibaba:
     #      functioncalling:
     #        weather:
