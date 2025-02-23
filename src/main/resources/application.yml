@@ -1,0 +1,23 @@
+debug: true
+
+logging:
+  level:
+    #    root: INFO
+    org.springframework.web: DEBUG
+    org.springframework.ai: DEBUG
+    #    org.springframework.ai.chat.client: DEBUG
+    org.springframework.ai.chat.client.advisor: DEBUG
+    reactor.netty: DEBUG
+
+spring:
+  ai:
+    dashscope:
+      api-key: ${DASHSCOPE_API_KEY}
+      chat:
+        options:
+          model: ${CHAT_MODEL}
+    #    alibaba:
+    #      functioncalling:
+    #        weather:
+    #          enabled: true
+    #          api-key: ${DASHSCOPE_API_KEY}
